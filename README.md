@@ -106,7 +106,7 @@ This application is intended for educational and general informational purposes 
 
 ## 👨‍💻 Developer
 
-**Mohammed Sahil**
+**Patan Mohammed Sahil**
 
 B.Tech – Computer Science and Engineering
 
